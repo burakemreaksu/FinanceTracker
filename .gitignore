@@ -1,0 +1,17 @@
+# .NET
+**/bin/
+**/obj/
+**/*.user
+**/appsettings.Development.json
+**/appsettings.json
+
+
+# Flutter
+**/.dart_tool/
+**/.build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE
+.vscode/
+.idea/
